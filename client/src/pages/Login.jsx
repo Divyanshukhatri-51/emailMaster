@@ -38,6 +38,7 @@ const Login = () => {
         title="Login to Your Account"
         description="Sign in to your AuraMail account to access your AI email drafts, credits, and personalized writing style."
         canonical="/login"
+        noIndex={true}
       />
 
       <div className="w-full max-w-md">

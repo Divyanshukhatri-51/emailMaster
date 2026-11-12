@@ -61,12 +61,17 @@ export default function SEO({
     };
 
     // 2. Canonical URL handling (normalize path, remove trailing slash except root)
-    let rawPath = canonical || location.pathname;
-    if (rawPath.length > 1 && rawPath.endsWith('/')) {
-      rawPath = rawPath.slice(0, -1);
+    const rawPath = canonical === false ? location.pathname : (canonical || location.pathname);
+    const normalizedPath = rawPath.length > 1 && rawPath.endsWith('/')
+      ? rawPath.slice(0, -1)
+      : rawPath;
+    const fullCanonicalUrl = `${SITE_URL}${normalizedPath === '/' ? '' : normalizedPath}`;
+
+    if (canonical === false) {
+      document.querySelector('link[rel="canonical"]')?.remove();
+    } else {
+      setLinkTag('canonical', fullCanonicalUrl);
     }
-    const fullCanonicalUrl = `${SITE_URL}${rawPath === '/' ? '' : rawPath}`;
-    setLinkTag('canonical', fullCanonicalUrl);
 
     // 3. Meta Description
     setMetaTag('name', 'description', description);

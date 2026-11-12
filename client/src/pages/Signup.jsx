@@ -38,6 +38,7 @@ const Signup = () => {
         title="Create a Free Account | AuraMail AI Email Drafter"
         description="Create your free AuraMail account and start crafting polished, professional AI-powered emails in seconds."
         canonical="/signup"
+        noIndex={true}
       />
 
       <div className="w-full max-w-md">

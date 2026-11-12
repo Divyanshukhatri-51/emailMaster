@@ -58,8 +58,8 @@ export default function Improve() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-10 pb-16">
       <SEO
-        title="Improve & Polish Email Drafts with AI | Tone Perfector"
-        description="Refine and polish your existing email drafts with AuraMail's AI. Fix tone, grammar, clarity, and professionalism in one click."
+        title="AI Email Improver: Refine Tone, Clarity & Grammar"
+        description="Improve an email draft with AI. Refine tone, grammar, clarity, and professionalism while keeping your original message and intent."
         canonical="/improve"
         keywords="improve email tone, polish email draft, rewrite email ai, email tone changer, business email editor"
       />
@@ -175,6 +175,18 @@ export default function Improve() {
           <ArrowRight className="w-4 h-4" />
         </Link>
       </aside>
+
+      <section aria-labelledby="email-improver-guide" className="mt-12 max-w-3xl">
+        <h2 id="email-improver-guide" className="text-xl font-semibold text-slate-100 mb-3">
+          Make an email clearer and more professional
+        </h2>
+        <p className="text-sm leading-relaxed text-slate-400">
+          Paste an email you have already written and describe the changes you want, such as a warmer greeting, a more concise message, or a more formal tone. AuraMail will rewrite the draft while preserving its purpose. Review the result before sending it.
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-slate-400">
+          Need a first draft instead? Use the <Link to="/generate" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">AI email generator</Link> to write from a topic, or return to the <Link to="/" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">AuraMail home page</Link> to explore both writing tools.
+        </p>
+      </section>
     </div>
   );
 }

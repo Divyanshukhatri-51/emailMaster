@@ -9,14 +9,14 @@ export default function NotFound() {
         title="404 - Page Not Found"
         description="The page you requested could not be found. Return to AuraMail home or explore our AI email generator and tone improver tools."
         noIndex={true}
-        canonical="/404"
+        canonical={false}
       />
 
       {/* Background glow effects */}
       <div className="absolute top-1/4 left-1/4 w-80 h-80 bg-blue-600/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-indigo-600/15 rounded-full blur-3xl pointer-events-none" />
 
-      <main className="relative z-10 max-w-2xl w-full text-center glass-panel p-8 sm:p-12 border-slate-800">
+      <section className="relative z-10 max-w-2xl w-full text-center glass-panel p-8 sm:p-12 border-slate-800" aria-labelledby="not-found-title">
         <div className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-blue-500/10 text-blue-400 mb-6 border border-blue-500/20 shadow-inner">
           <HelpCircle className="w-10 h-10" />
         </div>
@@ -25,7 +25,7 @@ export default function NotFound() {
           Error 404
         </div>
 
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
+        <h1 id="not-found-title" className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
           Page Not Found
         </h1>
 
@@ -88,7 +88,7 @@ export default function NotFound() {
             Go Back
           </button>
         </div>
-      </main>
+      </section>
     </div>
   );
 }
