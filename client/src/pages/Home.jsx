@@ -106,6 +106,12 @@ export default function Home() {
               Try the Generator
             </Link>
           </div>
+          <p className="mt-6 text-sm text-slate-500">
+            Looking for practical writing advice?{' '}
+            <Link to="/blog" className="text-blue-300 hover:text-blue-200 underline underline-offset-4">
+              Read the AuraMail email writing blog
+            </Link>.
+          </p>
         </section>
       </section>
     </div>

@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 import Generate from './pages/Generate';
 import Improve from './pages/Improve';
+import Blog from './pages/Blog';
 import Signup from './pages/Signup';
 import Login from './pages/Login';
 import History from './pages/History';
@@ -51,6 +52,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/generate" element={<Generate />} />
             <Route path="/improve" element={<Improve />} />
+            <Route path="/blog" element={<Blog />} />
             <Route path="/signup" element={<Signup />} />
             <Route path="/login" element={<Login />} />
 

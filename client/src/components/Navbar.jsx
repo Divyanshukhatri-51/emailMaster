@@ -11,6 +11,7 @@ import {
   Menu,
   X,
   Layers,
+  BookOpen,
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -46,6 +47,7 @@ export default function Navbar() {
   const publicLinks = [
     { to: '/generate', label: 'Generate', icon: Wand2, activeClass: 'bg-blue-600/20 text-blue-400' },
     { to: '/improve', label: 'Improve', icon: Sparkles, activeClass: 'bg-indigo-600/20 text-indigo-400' },
+    { to: '/blog', label: 'Blog', icon: BookOpen, activeClass: 'bg-purple-600/20 text-purple-400' },
     { to: '/#features', label: 'Features', icon: Layers, activeClass: 'bg-slate-800 text-blue-400' },
   ];
 
@@ -64,7 +66,7 @@ export default function Navbar() {
     });
   }
 
-  const allNavLinks = user ? [...publicLinks.slice(0, 2), ...authLinks] : publicLinks;
+  const allNavLinks = user ? [...publicLinks, ...authLinks] : publicLinks;
 
   return (
     <header className="fixed top-0 w-full z-50 glass-panel border-x-0 border-t-0 rounded-none bg-slate-950/80 backdrop-blur-md">
@@ -81,7 +83,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <div className="hidden md:flex gap-2 lg:gap-3 items-center">
+          <div className="hidden lg:flex gap-2 lg:gap-3 items-center">
             {allNavLinks.map(({ to, label, icon: Icon, activeClass }) => (
               <Link
                 key={to}
@@ -151,7 +153,7 @@ export default function Navbar() {
                 onClick={() => setIsOpen((v) => !v)}
                 aria-label="Toggle navigation menu"
                 aria-expanded={isOpen}
-                className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-all"
+                className="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-all"
               >
                 {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
               </button>
@@ -175,7 +177,7 @@ export default function Navbar() {
                 onClick={() => setIsOpen((v) => !v)}
                 aria-label="Toggle navigation menu"
                 aria-expanded={isOpen}
-                className="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-all ml-1"
+                className="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-all ml-1"
               >
                 {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
               </button>
@@ -186,7 +188,7 @@ export default function Navbar() {
 
       {/* ---------- MOBILE MENU PANEL ---------- */}
       <div
-        className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out border-slate-800 ${
+        className={`lg:hidden overflow-hidden transition-all duration-300 ease-in-out border-slate-800 ${
           isOpen
             ? 'max-h-[calc(100vh-4rem)] opacity-100 border-t'
             : 'max-h-0 opacity-0'
@@ -275,7 +277,7 @@ export default function Navbar() {
       {isOpen && (
         <div
           onClick={() => setIsOpen(false)}
-          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm md:hidden"
+          className="fixed inset-0 z-40 bg-black/60 backdrop-blur-sm lg:hidden"
           aria-hidden="true"
         />
       )}

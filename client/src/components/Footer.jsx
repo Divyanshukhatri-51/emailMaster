@@ -64,6 +64,14 @@ export default function Footer() {
                   Core Features
                 </Link>
               </li>
+              <li>
+                <Link
+                  to="/blog"
+                  className="inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-blue-400"
+                >
+                  Email Writing Blog
+                </Link>
+              </li>
               {user && (
                 <li>
                   <Link
@@ -138,6 +146,7 @@ export default function Footer() {
             <Link to="/" className="hover:text-blue-400 transition-colors">Home</Link>
             <Link to="/generate" className="hover:text-blue-400 transition-colors">Generate</Link>
             <Link to="/improve" className="hover:text-blue-400 transition-colors">Improve</Link>
+            <Link to="/blog" className="hover:text-blue-400 transition-colors">Blog</Link>
             {user ? (
               <Link to="/profile" className="hover:text-blue-400 transition-colors">Profile</Link>
             ) : (
