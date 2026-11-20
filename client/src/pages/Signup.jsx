@@ -35,7 +35,7 @@ const Signup = () => {
   return (
     <div className="flex flex-col items-center justify-center min-h-[calc(100vh-140px)] px-4 py-12">
       <SEO
-        title="Create a Free Account | AuraMail AI Email Drafter"
+        title="Create a Free Account | AuraMail"
         description="Create your free AuraMail account and start crafting polished, professional AI-powered emails in seconds."
         canonical="/signup"
         noIndex={true}
@@ -56,10 +56,10 @@ const Signup = () => {
             <div className="inline-flex p-3 rounded-xl bg-blue-500/10 text-blue-400 mb-3">
               <Sparkles className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+            <h1 className="text-2xl sm:text-3xl font-bold text-white">
               Create Your Account
             </h1>
-            <p className="text-slate-400 text-sm mt-1">Start generating emails with AI in seconds</p>
+            <h2 className="text-slate-400 text-sm mt-1 font-normal">Start generating emails with AI in seconds</h2>
           </header>
 
           {error && (

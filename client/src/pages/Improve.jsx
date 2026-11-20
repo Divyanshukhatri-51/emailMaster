@@ -58,14 +58,14 @@ export default function Improve() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-10 pb-16">
       <SEO
-        title="AI Email Improver: Refine Tone, Clarity & Grammar"
+        title="Improve Email Tone & Clarity | AuraMail"
         description="Improve an email draft with AI. Refine tone, grammar, clarity, and professionalism while keeping your original message and intent."
         canonical="/improve"
         keywords="improve email tone, polish email draft, rewrite email ai, email tone changer, business email editor"
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl sm:text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 mb-2">
+        <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">
           AI Email Tone Improver
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
@@ -176,16 +176,69 @@ export default function Improve() {
         </Link>
       </aside>
 
-      <section aria-labelledby="email-improver-guide" className="mt-12 max-w-3xl">
-        <h2 id="email-improver-guide" className="text-xl font-semibold text-slate-100 mb-3">
+      <section aria-labelledby="email-improver-guide" className="mt-12 max-w-3xl space-y-4 text-sm leading-relaxed text-slate-400">
+        <h2 id="email-improver-guide" className="text-xl font-semibold text-slate-100">
           Make an email clearer and more professional
         </h2>
-        <p className="text-sm leading-relaxed text-slate-400">
-          Paste an email you have already written and describe the changes you want, such as a warmer greeting, a more concise message, or a more formal tone. AuraMail will rewrite the draft while preserving its purpose. Review the result before sending it.
+        <p>
+          Paste an email you have already written and describe the change you want. A warmer greeting, a shorter explanation, a more formal close, or a request that sounds less abrupt are all useful instructions. AuraMail rewrites the wording so the message is easier to read, while keeping the purpose and the facts you included. The result is a draft, not a finished send. Read it once more and confirm names, dates, attachments, and any promise you are making before it leaves your inbox.
         </p>
-        <p className="mt-3 text-sm leading-relaxed text-slate-400">
-          Need a first draft instead? Use the <Link to="/generate" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">AI email generator</Link> to write from a topic, or return to the <Link to="/" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">AuraMail home page</Link> to explore both writing tools.
+        <p>
+          This page is the right place when the substance is already there and the wording is the problem. A follow-up that sounds impatient, an apology that feels too casual, or a client update that hides the next step can all be tightened without starting over. If you do not have a draft yet, write one with the generator first, then return here to adjust the tone.
         </p>
+        <h2 className="text-xl font-semibold text-slate-100 pt-2">
+          How to get a better revision
+        </h2>
+        <p>
+          Include the original message in full, including the greeting and sign-off, so the revision matches the relationship. Then name the reader and the outcome. “Make this polite” is a start. “Make this a polite follow-up to a client who has not replied in a week, and ask for a decision by Friday” gives the model a target. Keep confidential details out of the box unless you are comfortable sharing them with the writing service. After the draft appears, replace anything that does not sound like you and delete claims the original email never made.
+        </p>
+        <p>
+          Short emails often need structure more than decoration. Lead with why you are writing, give only the context the reader needs, and end with one clear action. The guides on the blog walk through that structure, how to choose formality for a manager or a client, and how to review an AI draft before you rely on it.
+        </p>
+        <h2 className="text-xl font-semibold text-slate-100 pt-2">
+          Related pages
+        </h2>
+        <nav aria-label="Related AuraMail pages">
+          <ul className="space-y-2">
+            <li>
+              <Link to="/generate" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                AI email generator
+              </Link>
+              <span> — write a first draft from a topic, tone, and audience.</span>
+            </li>
+            <li>
+              <Link to="/blog" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                Email writing blog
+              </Link>
+              <span> — practical guides for clearer professional messages.</span>
+            </li>
+            <li>
+              <Link to="/blog#write-clear-professional-emails" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                How to write a clear, professional email
+              </Link>
+            </li>
+            <li>
+              <Link to="/blog#choose-the-right-email-tone" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                How to choose the right tone for a work email
+              </Link>
+            </li>
+            <li>
+              <Link to="/blog#use-ai-to-draft-better-emails" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                How to use AI to draft better emails
+              </Link>
+            </li>
+            <li>
+              <Link to="/signup" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                Create a free AuraMail account
+              </Link>
+            </li>
+            <li>
+              <Link to="/" className="text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+                AuraMail home
+              </Link>
+            </li>
+          </ul>
+        </nav>
       </section>
     </div>
   );

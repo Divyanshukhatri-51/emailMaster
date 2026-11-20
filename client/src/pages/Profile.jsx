@@ -88,7 +88,7 @@ export default function Profile() {
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-emerald-400 mb-2 flex items-center gap-3">
+        <h1 className="text-3xl font-bold text-white mb-2 flex items-center gap-3">
           <User className="w-8 h-8 text-blue-400" /> My Profile & Writing Persona
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">

@@ -28,6 +28,9 @@ export default function NotFound() {
         <h1 id="not-found-title" className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
           Page Not Found
         </h1>
+        <h2 className="text-lg font-semibold text-slate-200 mb-3">
+          Continue with a page that exists
+        </h2>
 
         <p className="text-slate-400 text-base sm:text-lg mb-8 max-w-lg mx-auto leading-relaxed">
           The page you are looking for doesn't exist, has been removed, or is temporarily unavailable. Let's get you back on track.

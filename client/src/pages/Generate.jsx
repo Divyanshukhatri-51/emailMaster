@@ -60,14 +60,14 @@ export default function Generate() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-10 pb-16">
       <SEO
-        title="Generate AI Emails | Professional Email Drafter"
+        title="Generate Professional Emails | AuraMail"
         description="Generate polished, context-aware emails instantly with AI. Select custom tones, target audiences, and tailored instructions with AuraMail."
         canonical="/generate"
         keywords="ai email generator, automated email drafter, business email writer, client email generator"
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl sm:text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-400 mb-2">
+        <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">
           AI Email Generator
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
@@ -214,6 +214,56 @@ export default function Generate() {
           <ArrowRight className="w-4 h-4" />
         </Link>
       </aside>
+
+      <section aria-labelledby="email-generator-guide" className="mt-12 max-w-3xl space-y-4 text-sm leading-relaxed text-slate-400">
+        <h2 id="email-generator-guide" className="text-xl font-semibold text-slate-100">
+          Write a first draft from a topic
+        </h2>
+        <p>
+          Use the generator when you know the goal but do not yet have the sentences. Name the topic, choose a tone, and say who will read the message. A client update, a meeting request, a thank-you note, and a follow-up after a call all need different levels of formality. Extra instructions help: include the deadline, the decision you need, or the fact the reader must not miss. AuraMail returns a draft you can copy, then edit so every name, date, and commitment is accurate.
+        </p>
+        <p>
+          Treat the result as a starting point. Add the context only you know, remove lines that do not sound like you, and check that the request is easy to answer. If a paragraph is already written and only the tone is wrong, the improver is the better tool. The blog explains how to structure a professional email, how to match tone to the relationship, and how to review an AI draft before you send it.
+        </p>
+        <h2 className="text-xl font-semibold text-slate-100 pt-2">
+          Related pages
+        </h2>
+        <nav aria-label="Related AuraMail pages">
+          <ul className="space-y-2">
+            <li>
+              <Link to="/improve" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                AI email improver
+              </Link>
+              <span> — refine a draft you have already written.</span>
+            </li>
+            <li>
+              <Link to="/blog" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                Email writing blog
+              </Link>
+            </li>
+            <li>
+              <Link to="/blog#write-clear-professional-emails" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                How to write a clear, professional email
+              </Link>
+            </li>
+            <li>
+              <Link to="/blog#use-ai-to-draft-better-emails" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                How to use AI to draft better emails
+              </Link>
+            </li>
+            <li>
+              <Link to="/signup" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                Create a free AuraMail account
+              </Link>
+            </li>
+            <li>
+              <Link to="/" className="text-blue-400 hover:text-blue-300 underline underline-offset-4">
+                AuraMail home
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      </section>
     </div>
   );
 }

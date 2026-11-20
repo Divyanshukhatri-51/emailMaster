@@ -3,6 +3,7 @@ User-agent: *
 Allow: /
 Allow: /generate
 Allow: /improve
+Allow: /blog
 Allow: /login
 Allow: /signup
 

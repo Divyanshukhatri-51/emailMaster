@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <div className="relative overflow-hidden w-full">
       <SEO
-        title="AuraMail | Free AI Email Generator & Professional Writing Assistant"
+        title="AuraMail | AI Email Writer & Improver"
         description="Craft high-converting, professional emails in seconds with AuraMail. Powered by AI for tone refinement, instant drafting, and email perfection."
         canonical="/"
         keywords="ai email generator, automated email writer, email drafter, business email writer, groq ai email"
@@ -23,11 +23,9 @@ export default function Home() {
           <span>Powered by Ultra-Fast Groq LPU & AI Models</span>
         </div>
 
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl">
+        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl text-white">
           Craft perfect emails in <br className="hidden sm:inline" />
-          <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500">
-            seconds, not hours.
-          </span>
+          <span className="text-indigo-300">seconds, not hours.</span>
         </h1>
 
         <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mb-12 leading-relaxed">

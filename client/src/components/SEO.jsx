@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom';
 
 const SITE_URL = 'https://auramail-iota.vercel.app';
 const SITE_NAME = 'AuraMail';
-const DEFAULT_TITLE = 'AuraMail | AI Email Generator & Professional Writing Assistant';
+const DEFAULT_TITLE = 'AuraMail | AI Email Writer & Improver';
 const DEFAULT_DESCRIPTION = 'Craft high-converting, professional emails in seconds with AuraMail. Powered by AI for tone refinement, instant drafting, and email perfection.';
 
 /**

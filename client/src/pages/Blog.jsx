@@ -72,7 +72,7 @@ export default function Blog() {
   return (
     <>
       <SEO
-        title="Email Writing Blog: Tips for Clear, Professional Emails"
+        title="Professional Email Writing Tips | AuraMail"
         description="Read practical email writing advice on professional tone, clear messages, and using AI to draft and improve emails with confidence."
         canonical="/blog"
         keywords="professional email writing tips, business email tone, email clarity, AI email writing"
@@ -121,7 +121,7 @@ export default function Blog() {
               </header>
               <div className="space-y-4 text-sm sm:text-base leading-relaxed text-slate-300">
                 {article.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-              </div>
+              </div> 
               <ul className="mt-6 space-y-2 text-sm text-slate-300" aria-label="Key takeaways">
                 {article.checklist.map((item) => (
                   <li key={item} className="flex items-start gap-2">
