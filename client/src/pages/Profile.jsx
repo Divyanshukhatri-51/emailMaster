@@ -88,7 +88,7 @@ export default function Profile() {
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl font-bold text-white mb-2 flex items-center gap-3">
+        <h1 className="text-3xl font-bold text-slate-100 mb-2 flex items-center gap-3">
           <User className="w-8 h-8 text-blue-400" /> My Profile & Writing Persona
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
@@ -99,7 +99,7 @@ export default function Profile() {
       <div className="grid grid-cols-1 gap-8">
         {/* Account Info */}
         <section aria-label="Account Credentials" className="glass-panel p-6">
-          <h2 className="text-xl font-semibold mb-6 flex items-center gap-2 text-white">
+          <h2 className="text-xl font-semibold mb-6 flex items-center gap-2 text-slate-100">
             Account Information
           </h2>
           <div className="space-y-4">
@@ -121,7 +121,7 @@ export default function Profile() {
         {/* Writing Style */}
         <section aria-label="Personal Writing Style Settings" className="glass-panel p-6">
           <div className="flex justify-between items-center mb-6">
-            <h2 className="text-xl font-semibold flex items-center gap-2 text-white">
+            <h2 className="text-xl font-semibold flex items-center gap-2 text-slate-100">
               Personal Writing Style
             </h2>
             <button

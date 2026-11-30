@@ -56,7 +56,7 @@ const Signup = () => {
             <div className="inline-flex p-3 rounded-xl bg-blue-500/10 text-blue-400 mb-3">
               <Sparkles className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-white">
+            <h1 className="text-2xl sm:text-3xl font-bold text-slate-100">
               Create Your Account
             </h1>
             <h2 className="text-slate-400 text-sm mt-1 font-normal">Start generating emails with AI in seconds</h2>

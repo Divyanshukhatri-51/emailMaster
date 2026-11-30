@@ -56,7 +56,7 @@ const Login = () => {
             <div className="inline-flex p-3 rounded-xl bg-blue-500/10 text-blue-400 mb-3">
               <Mail className="w-6 h-6" />
             </div>
-            <h1 className="text-2xl sm:text-3xl font-bold text-white">
+            <h1 className="text-2xl sm:text-3xl font-bold text-slate-100">
               Welcome Back
             </h1>
             <h2 className="text-slate-400 text-sm mt-1 font-normal">Sign in to your AuraMail account</h2>

@@ -76,7 +76,7 @@ export default function AdminDashboard() {
       />
 
       <header className="mb-8">
-        <h1 className="text-3xl font-bold text-white mb-2 flex items-center gap-3">
+        <h1 className="text-3xl font-bold text-slate-100 mb-2 flex items-center gap-3">
           <Database className="w-8 h-8 text-orange-400" /> Admin Dashboard
         </h1>
         <p className="text-slate-400">Manage registered users, roles, and generated email logs.</p>

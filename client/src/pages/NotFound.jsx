@@ -25,7 +25,7 @@ export default function NotFound() {
           Error 404
         </div>
 
-        <h1 id="not-found-title" className="text-4xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
+        <h1 id="not-found-title" className="text-4xl sm:text-5xl font-extrabold text-slate-100 tracking-tight mb-4">
           Page Not Found
         </h1>
         <h2 className="text-lg font-semibold text-slate-200 mb-3">
@@ -46,7 +46,7 @@ export default function NotFound() {
               <Wand2 className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-semibold text-white group-hover:text-blue-400 transition-colors">
+              <div className="font-semibold text-slate-100 group-hover:text-blue-400 transition-colors">
                 Generate Email
               </div>
               <div className="text-xs text-slate-400">
@@ -63,7 +63,7 @@ export default function NotFound() {
               <Sparkles className="w-5 h-5" />
             </div>
             <div>
-              <div className="font-semibold text-white group-hover:text-indigo-400 transition-colors">
+              <div className="font-semibold text-slate-100 group-hover:text-indigo-400 transition-colors">
                 Improve Draft
               </div>
               <div className="text-xs text-slate-400">

@@ -85,7 +85,7 @@ export default function Blog() {
             <BookOpen className="w-4 h-4" aria-hidden="true" />
             <span>AuraMail Email Writing Blog</span>
           </div>
-          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-5">
+          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-100 mb-5">
             Write better professional emails
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-slate-400">
@@ -116,7 +116,7 @@ export default function Blog() {
             <article id={article.id} key={article.id} className="scroll-mt-24 glass-panel rounded-2xl p-6 sm:p-9">
               <header className="mb-6">
                 <p className="text-xs uppercase tracking-wider text-indigo-300 mb-2">Email writing guide</p>
-                <h2 className="text-2xl sm:text-3xl font-bold text-white">{article.title}</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold text-slate-100">{article.title}</h2>
                 <p className="mt-3 text-slate-400 leading-relaxed">{article.summary}</p>
               </header>
               <div className="space-y-4 text-sm sm:text-base leading-relaxed text-slate-300">

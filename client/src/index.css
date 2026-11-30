@@ -1,5 +1,43 @@
 @import "tailwindcss";
 
+/* Map the app's existing Tailwind palette onto the shared warm brand colors. */
+@theme {
+  --color-slate-950: #FAF7F2;
+  --color-slate-900: #FFFFFF;
+  --color-slate-850: #FFFFFF;
+  --color-slate-800: #E7E0D5;
+  --color-slate-700: #E7E0D5;
+  --color-slate-600: #52606D;
+  --color-slate-500: #52606D;
+  --color-slate-400: #52606D;
+  --color-slate-300: #1F2933;
+  --color-slate-200: #1F2933;
+  --color-slate-100: #1F2933;
+
+  --color-blue-900: #9A3412;
+  --color-blue-800: #9A3412;
+  --color-blue-700: #C2410C;
+  --color-blue-600: #C2410C;
+  --color-blue-500: #C2410C;
+  --color-blue-400: #C2410C;
+  --color-blue-300: #9A3412;
+  --color-blue-200: #9A3412;
+  --color-indigo-900: #9A3412;
+  --color-indigo-800: #9A3412;
+  --color-indigo-700: #C2410C;
+  --color-indigo-600: #C2410C;
+  --color-indigo-500: #C2410C;
+  --color-indigo-400: #C2410C;
+  --color-indigo-300: #C2410C;
+  --color-indigo-200: #9A3412;
+  --color-purple-600: #C2410C;
+  --color-purple-500: #C2410C;
+  --color-purple-400: #C2410C;
+  --color-emerald-600: #0F766E;
+  --color-emerald-500: #0F766E;
+  --color-emerald-400: #0F766E;
+}
+
 @layer base {
   body {
     @apply bg-slate-950 text-slate-100 min-h-screen font-sans;
@@ -8,14 +46,18 @@
 
 @layer utilities {
   .glass-panel {
-    @apply bg-slate-900/50 backdrop-blur-md border border-slate-800 rounded-2xl shadow-xl;
+    @apply bg-white border border-slate-800 rounded-2xl shadow-xl;
   }
-  
+
   .primary-gradient {
-    @apply bg-linear-to-r from-blue-600 to-indigo-600;
+    background: #C2410C;
   }
-  
+
   .primary-gradient-hover {
-    @apply bg-linear-to-r from-blue-500 to-indigo-500 transition-all duration-300;
+    transition: background-color 300ms ease;
+  }
+
+  .primary-gradient-hover:hover {
+    background: #9A3412;
   }
 }

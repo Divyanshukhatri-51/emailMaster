@@ -23,7 +23,7 @@ export default function Home() {
           <span>Powered by Ultra-Fast Groq LPU & AI Models</span>
         </div>
 
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl text-white">
+        <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl text-slate-100">
           Craft perfect emails in <br className="hidden sm:inline" />
           <span className="text-indigo-300">seconds, not hours.</span>
         </h1>
@@ -54,7 +54,7 @@ export default function Home() {
         {/* Feature Highlights Section */}
         <section id="features" aria-label="Key Features" className="w-full max-w-5xl mt-32 scroll-mt-24">
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-100 mb-4">
               Engineered for Effortless Communication
             </h2>
             <p className="text-slate-400 max-w-xl mx-auto text-sm sm:text-base">
@@ -83,7 +83,7 @@ export default function Home() {
 
         {/* Call to Action Banner */}
         <section aria-label="Call to Action" className="w-full max-w-5xl mt-24 glass-panel p-8 sm:p-12 text-center border-blue-500/20 bg-gradient-to-b from-slate-900/80 to-slate-950/80">
-          <h2 className="text-2xl sm:text-4xl font-bold text-white mb-4">
+          <h2 className="text-2xl sm:text-4xl font-bold text-slate-100 mb-4">
             Ready to Transform Your Email Productivity?
           </h2>
           <p className="text-slate-400 max-w-xl mx-auto mb-8 text-sm sm:text-base">
@@ -122,7 +122,7 @@ function FeatureCard({ icon, title, desc }) {
       <div className="p-4 bg-slate-800/80 rounded-2xl mb-6 shadow-inner border border-slate-700/50">
         {icon}
       </div>
-      <h3 className="text-xl font-bold text-white mb-3">{title}</h3>
+      <h3 className="text-xl font-bold text-slate-100 mb-3">{title}</h3>
       <p className="text-slate-400 text-sm leading-relaxed">{desc}</p>
     </article>
   );

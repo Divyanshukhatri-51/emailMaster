@@ -67,7 +67,7 @@ export default function Generate() {
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl sm:text-4xl font-bold text-white mb-2">
+        <h1 className="text-3xl sm:text-4xl font-bold text-slate-100 mb-2">
           AI Email Generator
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
