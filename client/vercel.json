@@ -1,5 +1,13 @@
 {
+  "redirects": [
+    { "source": "/generate/", "destination": "/generate", "permanent": true },
+    { "source": "/improve/", "destination": "/improve", "permanent": true },
+    { "source": "/blog/", "destination": "/blog", "permanent": true }
+  ],
   "rewrites": [
+    { "source": "/generate", "destination": "/generate.html" },
+    { "source": "/improve", "destination": "/improve.html" },
+    { "source": "/blog", "destination": "/blog.html" },
     {
       "source": "/(.*)",
       "destination": "/index.html"

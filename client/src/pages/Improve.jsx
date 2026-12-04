@@ -3,6 +3,7 @@ import { Sparkles, Copy, Loader2, Check, Wand2, ArrowRight } from 'lucide-react'
 import { useNavigate, Link } from 'react-router-dom';
 import api from '../services/api';
 import SEO from '../components/SEO';
+import { publicPageSeo } from '../../route-seo.js';
 
 export default function Improve() {
   const navigate = useNavigate();
@@ -58,18 +59,18 @@ export default function Improve() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-10 pb-16">
       <SEO
-        title="Improve Email Tone & Clarity | AuraMail"
-        description="Improve an email draft with AI. Refine tone, grammar, clarity, and professionalism while keeping your original message and intent."
+        title={publicPageSeo['/improve'].title}
+        description={publicPageSeo['/improve'].description}
         canonical="/improve"
         keywords="improve email tone, polish email draft, rewrite email ai, email tone changer, business email editor"
       />
 
       <header className="mb-10">
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-100 mb-2">
-          AI Email Tone Improver
+          Improve the tone and clarity of an email draft
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
-          Paste your draft, and let AuraMail's AI refine phrasing, clarity, and professionalism.
+          Paste an email you have already written and describe the changes you want. Refine phrasing while preserving your message and intent.
         </p>
       </header>
 

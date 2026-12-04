@@ -3,6 +3,7 @@ import { Send, Copy, Loader2, Check, Sparkles, ArrowRight } from 'lucide-react';
 import { useNavigate, Link } from 'react-router-dom';
 import api from '../services/api';
 import SEO from '../components/SEO';
+import { publicPageSeo } from '../../route-seo.js';
 
 export default function Generate() {
   const navigate = useNavigate();
@@ -60,18 +61,18 @@ export default function Generate() {
   return (
     <div className="max-w-6xl mx-auto px-4 pt-10 pb-16">
       <SEO
-        title="Generate Professional Emails | AuraMail"
-        description="Generate polished, context-aware emails instantly with AI. Select custom tones, target audiences, and tailored instructions with AuraMail."
+        title={publicPageSeo['/generate'].title}
+        description={publicPageSeo['/generate'].description}
         canonical="/generate"
         keywords="ai email generator, automated email drafter, business email writer, client email generator"
       />
 
       <header className="mb-10">
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-100 mb-2">
-          AI Email Generator
+          Generate a work email from your topic and audience
         </h1>
         <p className="text-slate-400 text-sm sm:text-base">
-          Describe what you need, and AuraMail will craft the ideal email draft in seconds.
+          Start with the purpose, reader, and tone. AuraMail creates a first draft you can review, personalize, and edit before sending.
         </p>
       </header>
 

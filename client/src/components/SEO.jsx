@@ -48,29 +48,28 @@ export default function SEO({
       element.setAttribute('content', content);
     };
 
-    // Helper to update or create a link tag
-    const setLinkTag = (rel, href) => {
-      if (!href) return;
-      let element = document.querySelector(`link[rel="${rel}"]`);
-      if (!element) {
-        element = document.createElement('link');
-        element.setAttribute('rel', rel);
-        document.head.appendChild(element);
-      }
-      element.setAttribute('href', href);
-    };
-
-    // 2. Canonical URL handling (normalize path, remove trailing slash except root)
-    const rawPath = canonical === false ? location.pathname : (canonical || location.pathname);
-    const normalizedPath = rawPath.length > 1 && rawPath.endsWith('/')
-      ? rawPath.slice(0, -1)
-      : rawPath;
-    const fullCanonicalUrl = `${SITE_URL}${normalizedPath === '/' ? '' : normalizedPath}`;
+    // 2. Canonical URL handling. Canonicals are route-specific, without query/hash
+    // parameters, and there should only ever be one canonical link in the document.
+    const canonicalValue = canonical === false ? null : (canonical || location.pathname);
+    const canonicalPath = canonicalValue
+      ? new URL(canonicalValue, SITE_URL).pathname
+      : null;
+    const normalizedPath = canonicalPath && canonicalPath.length > 1
+      ? canonicalPath.replace(/\/+$/, '')
+      : (canonicalPath || '/');
+    const fullCanonicalUrl = `${SITE_URL}${normalizedPath === '/' ? '/' : normalizedPath}`;
 
     if (canonical === false) {
       document.querySelector('link[rel="canonical"]')?.remove();
     } else {
-      setLinkTag('canonical', fullCanonicalUrl);
+      const canonicalLinks = document.querySelectorAll('link[rel="canonical"]');
+      const canonicalLink = canonicalLinks[0] || document.createElement('link');
+      canonicalLinks.forEach((link) => {
+        if (link !== canonicalLink) link.remove();
+      });
+      canonicalLink.setAttribute('rel', 'canonical');
+      canonicalLink.setAttribute('href', fullCanonicalUrl);
+      if (!canonicalLink.isConnected) document.head.appendChild(canonicalLink);
     }
 
     // 3. Meta Description
@@ -98,6 +97,5 @@ export default function SEO({
     setMetaTag('name', 'twitter:description', description);
     setMetaTag('name', 'twitter:image', absoluteOgImage);
   }, [title, description, canonical, keywords, noIndex, ogType, ogImage, location.pathname]);
-
   return null;
 }

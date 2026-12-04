@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, CheckCircle2 } from 'lucide-react';
 import SEO from '../components/SEO';
+import { publicPageSeo } from '../../route-seo.js';
 
 const siteUrl = 'https://auramail-iota.vercel.app';
 
@@ -72,8 +73,8 @@ export default function Blog() {
   return (
     <>
       <SEO
-        title="Professional Email Writing Tips | AuraMail"
-        description="Read practical email writing advice on professional tone, clear messages, and using AI to draft and improve emails with confidence."
+        title={publicPageSeo['/blog'].title}
+        description={publicPageSeo['/blog'].description}
         canonical="/blog"
         keywords="professional email writing tips, business email tone, email clarity, AI email writing"
       />

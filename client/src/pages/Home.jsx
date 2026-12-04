@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom';
 import { Wand2, Sparkles, ArrowRight, ShieldCheck, Zap, Sliders, CheckCircle2 } from 'lucide-react';
 import SEO from '../components/SEO';
+import { publicPageSeo } from '../../route-seo.js';
 
 export default function Home() {
   return (
     <div className="relative overflow-hidden w-full">
       <SEO
-        title="AuraMail | AI Email Writer & Improver"
-        description="Craft high-converting, professional emails in seconds with AuraMail. Powered by AI for tone refinement, instant drafting, and email perfection."
+        title={publicPageSeo['/'].title}
+        description={publicPageSeo['/'].description}
         canonical="/"
         keywords="ai email generator, automated email writer, email drafter, business email writer, groq ai email"
       />
@@ -24,8 +25,8 @@ export default function Home() {
         </div>
 
         <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl text-slate-100">
-          Craft perfect emails in <br className="hidden sm:inline" />
-          <span className="text-indigo-300">seconds, not hours.</span>
+          Create better professional emails with AI in just{' '}
+          <span className="text-indigo-300">seconds!</span>
         </h1>
 
         <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mb-12 leading-relaxed">
